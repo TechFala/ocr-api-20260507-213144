@@ -1,0 +1,25 @@
+# Ignorar arquivos do Git
+.git
+.gitignore
+
+# Ignorar ambientes virtuais Python (pesadíssimos)
+venv/
+env/
+.env
+
+# Ignorar cache do Python (não serve para o Linux do container)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar arquivos temporários locais
+temp_uploads/*
+!temp_uploads/.gitkeep
+
+# Ignorar arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Ignorar logs locais
+*.log
